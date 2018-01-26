@@ -10,7 +10,7 @@ Tasks:
 6. figure out how to compare models using different families
 7. what is the difference between gam and gamm? do they produce different results with same arguments?
 
-community-level measures vs community composition
-look at murids on new controls
-solve autocorrelation problems in GAMs
-error structure: neg binomial?
+* community-level measures vs community composition
+* look at murids on new controls
+* solve autocorrelation problems in GAMs
+* error structure: neg binomial?
